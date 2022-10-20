@@ -1,2 +1,24 @@
 Welcome to the flight-planning-tool-for-Hybrid-UAV-system wiki! 
 ![image](https://user-images.githubusercontent.com/62855877/196884380-7f3a054d-3540-4abd-ad9b-50c5a5b362b4.png)
+To use the tool after installation in Matlab, you are required to input the following:
+- side lap and end lap%
+- flying height and speed
+- camera type
+- LiDAR type
+- configuration either portrait or landscape
+- inclination angle
+
+Optional input
+- add marginal strips
+- input waypoints uncertainty
+- plot the footprints
+
+Implimentation steps:
+- compute the photoflight plan button: this is to apply the photogrammetric planning where LiDAR planning setting is a byproduct. 
+- LiDAR point density button: this is to estimate initiall density pf points assuming typical scanning conditions.
+- Compute error button: this is optional to estimate the theoretical mean error in the point cloud using error propagation.
+
+Illustration
+input parameters: 
+End lap=70%, Side lap=60%, flying height 50m, Flying speed=15 m/s
+Camera type=Mapir, Lidar type=OS1
