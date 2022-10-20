@@ -27,3 +27,4 @@ The output will be
 ![image](https://user-images.githubusercontent.com/62855877/196891367-634e5fce-6449-4056-829c-bbf5c78bc295.png)
 Then if you wanted to check the initiall Lidar point density it will be 
  
+![image](https://user-images.githubusercontent.com/62855877/196891693-5e4d2208-82cb-487a-8e0d-509128e4d1af.png)
