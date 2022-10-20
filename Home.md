@@ -21,4 +21,9 @@ Implimentation steps:
 Illustration
 input parameters: 
 End lap=70%, Side lap=60%, flying height 50m, Flying speed=15 m/s
-Camera type=Mapir, Lidar type=OS1
+Camera type=Mapir, Lidar type=OS1, inclination angle =30
+The shapefile of the area can be found in the shared files.
+The output will be 
+![image](https://user-images.githubusercontent.com/62855877/196891367-634e5fce-6449-4056-829c-bbf5c78bc295.png)
+Then if you wanted to check the initiall Lidar point density it will be 
+ 
